@@ -63,7 +63,7 @@ class AutoresController {
       if (!autorFoiDeletado) {
         return res.status(404).json({ message: `Autor com id ${params.id} não encontrado` });
       }
-      return res.status(200).json({ message: 'autor excluído' });
+      return res.status(200).json({ message: 'autor excluídoo' });
     } catch (err) {
       return res.status(500).json(err.message);
     }

@@ -23,7 +23,7 @@ services:
     volumes:
       - ./:/app:cached
   db:
-    image: postgres
+    image: postgres:17
     container_name: livraria_db
     environment:
       - POSTGRES_USER=postgres
